@@ -1,58 +1,55 @@
-<!-- <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=120&section=header"/> -->
+<div align="center">
 
-## My Technical Skills
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,100:172554&height=130&section=header&text=FELIPE&fontSize=58&fontColor=60A5FA&animation=fadeIn" />
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=520&lines=Linux+%26+Infrastructure;Computer+Engineering;Build.+Break.+Understand.+Repeat." />
 
-#### Master Skill:
+</div>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)&nbsp;
-![Arch](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)&nbsp;
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)&nbsp;
-![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)&nbsp;
+```yaml
+profile:
+  role: Junior Infrastructure Analyst
+  studies: Computer Engineering
+  focus: Linux, infrastructure and software
+  philosophy: Understand how things work under the hood
+```
 
-#### Intermediate Skill:
+I work with **Linux infrastructure**, server administration, monitoring and troubleshooting. I'm also a Computer Engineering student, interested in operating systems, software development, hardware and performance optimization.
 
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![LibreOffice](https://img.shields.io/badge/LibreOffice-18A303?style=for-the-badge&logo=LibreOffice&logoColor=white)&nbsp;
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-![Gnu Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)&nbsp;
+Away from the terminal: **games, music, audio, anime, manga and science fiction.**
 
-#### Basic Skill:
+### / toolbox
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
-![GIMP](https://img.shields.io/badge/gimp-5C5543?style=for-the-badge&logo=gimp&logoColor=white)&nbsp;
-![Firefox Browser](https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)&nbsp;
-![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?&style=for-the-badge&logo=vim&logoColor=white)&nbsp;
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)&nbsp;
-![Wolfram](https://img.shields.io/badge/Wolfram-DD1100?&style=for-the-badge&logo=Wolfram&logoColor=white)&nbsp;
-![VirtualBox](https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white)&nbsp;
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)&nbsp;
+<div align="center">
 
-&nbsp;
-&nbsp;
+<img src="https://skillicons.dev/icons?i=linux,arch,bash,git,github,c,cpp,python,cmake&theme=dark" />
 
-<br>
+</div>
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=FelipePF&theme=tokyonight&locale=pt_BR" alt="GitHub Streak" /> </a>
-</p>
-<br>
+### / things I'm building
 
+- **Local Audio Player** — a local music player focused on performance, optimization and usability.
+- **Project Valquíria** — experiments with Linux From Scratch and the internals of Linux systems.
+- **Linux Lab** — scripts, configurations and infrastructure experiments.
 
-<!--  <a href="https://imgur.com/LRiGq8k"><img src="https://i.imgur.com/LRiGq8k.png" title="source: imgur.com" /></a> -->
+### / github activity
 
-<p align="center"> Profissional especializado em Linux com certificação pela 4Linux, especialmente com experiência em sistemas Debian, amplo conhecimento desde conhecimento em Hardware até planejamento de tarefas e LibreOffice, e habilidade avançada em linguagem de programação de Script Shell para Servidores. Atualmente, estou buscando aprimorar meu conjunto de habilidades com foco em segurança cibernética, redes e Servidor, com planos de obter certificações LPI e aprofundar minha expertise como SysAdmin Linux. Sou dedicado à aprendizagem contínua, dedicando meu tempo livre para estudar novas tecnologias e ler sobre tendências na área. Minha abordagem proativa e paixão por desafios e a busca em superá-los tornam-me um profissional em constante evolução.</p>&nbsp;
+<div align="center">
 
-## Contacts:
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=FelipePF&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipePF&layout=compact&theme=transparent&hide_border=true" />
 
-<div> 
-<a href = "mailto:felipepfeliciano@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://steamcommunity.com/id/Felipe_Lodbrock" target="_blank"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white"  target="_blank"></a> 
-</div>&nbsp;&nbsp;
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=FelipePF&bg_color=00000000&color=60a5fa&line=3b82f6&point=ffffff&area=true&hide_border=true" />
 
-  
-  
-<!-- <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=120&section=footer"/> -->
+</div>
+
+<div align="center">
+
+`STATUS: ALWAYS LEARNING  //  MODE: BUILD / EXPLORE / REPEAT`
+
+<a href="mailto:felipepfeliciano@gmail.com"><img src="https://img.shields.io/badge/email-contact-2563eb?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://steamcommunity.com/id/Felipe_Lodbrock"><img src="https://img.shields.io/badge/Steam-profile-171717?style=flat-square&logo=steam&logoColor=white" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:09090b&height=85&section=footer" />
+
+</div>
