@@ -56,11 +56,11 @@ I'm also studying Computer Engineering, exploring software development, operatin
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=FelipePF&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="150" />
+<img src="https://github-readme-stats.vercel.app/api?username=FelipePF&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" height="160" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipePF&layout=compact&theme=transparent&hide_border=true" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipePF&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=86400" height="160" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipePF&bg_color=00000000&color=60a5fa&line=3b82f6&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipePF&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
