@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:101827&height=130&section=header&text=FELIPE&fontSize=60&fontColor=60A5FA&fontAlignY=50&animation=fadeIn" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=500&lines=Initializing+profile...;Loading+Linux+environment...;Systems+online.;Welcome+to+my+workspace." />
 
 </div>
@@ -69,7 +65,4 @@ I'm also studying Computer Engineering, exploring software development, operatin
 STATUS: ALWAYS LEARNING
 MODE: BUILD / EXPLORE / REPEAT
 ```
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:050505,100:1d4ed8&height=80&section=footer&text=EOF&fontColor=60A5FA&fontSize=20" width="100%" />
-
 </div>
