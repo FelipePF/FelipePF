@@ -29,7 +29,7 @@ I'm also studying Computer Engineering, exploring software development, operatin
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,arch,bash,cpp,python,c,cmake,git,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,arch,debian,bash,cpp,c,cmake,git,docker&theme=dark" />
 
 </div>
 
