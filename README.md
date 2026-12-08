@@ -7,6 +7,7 @@ user:
   name: Felipe
   occupation: Junior Infrastructure Analyst
   education: Computer Engineering
+  Specialization: Linux Servers by 4Linux
   location: Brazil
 
 environment:
@@ -44,7 +45,7 @@ I'm also studying Computer Engineering, exploring software development, operatin
 ### `04 / OFFLINE MODE`
 
 - Gaming and exploring virtual worlds.
-- Music, audio quality and FLAC.
+- Music and audio quality.
 - Anime, manga and science fiction.
 - Hardware and PC customization.
 
