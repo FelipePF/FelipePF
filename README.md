@@ -60,7 +60,6 @@ I'm also studying Computer Engineering, exploring software development, operatin
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=FelipePF&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="160" />
 
-<img src="./profile/streak.svg" width="95%" alt="GitHub contribution streak" />
 
 </div>
 
